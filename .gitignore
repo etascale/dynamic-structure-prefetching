@@ -1,0 +1,75 @@
+# CMake build directories
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# CMake, Ninja, and CTest generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+compile_flags.txt
+CTestTestfile.cmake
+CTestCostData.txt
+DartConfiguration.tcl
+CPackConfig.cmake
+CPackSourceConfig.cmake
+_CPack_Packages/
+CMakeScripts/
+Testing/
+build.ninja
+.ninja_deps
+.ninja_log
+Makefile
+CMakeUserPresets.json
+
+# C and C++ build artifacts
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.dll.a
+*.exe
+*.out
+*.app
+*.exp
+*.idb
+*.ilk
+*.pdb
+*.dSYM/
+*.d
+*.gch
+*.pch
+*.dwo
+*.dwp
+
+# Coverage and profiling outputs
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# LLVM and Clang generated artifacts
+*.bc
+*.thinlto.bc
+*.imports
+*.opt.yaml
+*.remarks
+
+# Editor backup files
+*~
+*.swp
+*.swo
